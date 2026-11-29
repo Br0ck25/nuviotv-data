@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-11-27",
-  "to": "2026-12-12"
+  "from": "2026-11-28",
+  "to": "2026-12-13"
  },
  "leagues": [
   {
@@ -14,17 +14,6 @@
   }
  ],
  "events": [
-  {
-   "id": "2624420",
-   "league": "wwe",
-   "name": "SmackDown #1423",
-   "start": "2026-11-27T01:00:00Z",
-   "hasTime": true,
-   "venue": "Intrust Bank Arena",
-   "city": "Wichita, Kansas",
-   "country": "United States",
-   "about": null
-  },
   {
    "id": "2599796",
    "league": "wwe",
@@ -103,5 +92,5 @@
    "about": null
   }
  ],
- "generated": "2026-11-28T17:34:58Z"
+ "generated": "2026-11-29T17:50:56Z"
 }
