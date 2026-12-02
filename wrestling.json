@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-11-29",
-  "to": "2026-12-14"
+  "from": "2026-12-01",
+  "to": "2026-12-16"
  },
  "leagues": [
   {
@@ -15,10 +15,21 @@
  ],
  "events": [
   {
+   "id": "2624422",
+   "league": "wwe",
+   "name": "RAW #1749",
+   "start": "2026-12-01T01:00:00Z",
+   "hasTime": true,
+   "venue": "Simmons Bank Arena",
+   "city": "North Little Rock, Arkansas",
+   "country": "United States",
+   "about": "WWE World Tag Team Title Match Je'Von Evans & Penta (c) vs. Los Americanos (Bravo Americano & Rayo Americano) Singles Match Big Cass vs. Chad Gable Tag Team Match Alpha Academy (Akira Tozawa & Otis) vs. The 946 (Bronco Nima & Lucien Price) WWE Women's Intercontinental Title Match IYO SKY (c) vs. Sol Ruca Tag Team Match LA Knight & Seth Rollins vs. The Judgment Day (Dominik Mysterio & JD McDonagh)"
+  },
+  {
    "id": "2632488",
    "league": "wwe",
    "name": "NXT #866",
-   "start": "2026-12-01T00:00:00Z",
+   "start": "2026-12-02T01:00:00Z",
    "hasTime": true,
    "venue": "WWE Performance Center",
    "city": "Orlando, Florida",
@@ -26,21 +37,10 @@
    "about": "Singles Match Tony D'Angelo vs. Myles Borne Singles Match Sean Legacy vs. Saquon Shugars Triple Threat Match Daga vs. Lexis King vs. Dion Lennox WWE NXT North American Title #1 Contendership Fatal Four Way Match EK Prosper vs. Zilla Fatu vs. Kam Hendrix vs. Tristan Angels"
   },
   {
-   "id": "2624422",
-   "league": "wwe",
-   "name": "RAW #1749",
-   "start": "2026-12-01T00:00:00Z",
-   "hasTime": true,
-   "venue": "Simmons Bank Arena",
-   "city": "North Little Rock, Arkansas",
-   "country": "United States",
-   "about": "Singles Match Big Cass vs. Chad Gable"
-  },
-  {
    "id": "2624423",
    "league": "wwe",
    "name": "SmackDown #1424",
-   "start": "2026-12-04T00:00:00Z",
+   "start": "2026-12-05T01:00:00Z",
    "hasTime": true,
    "venue": "Van Andel Arena",
    "city": "Grand Rapids, Michigan",
@@ -90,7 +90,18 @@
    "city": "Perth, Western Australia",
    "country": "Australia",
    "about": null
+  },
+  {
+   "id": "2626996",
+   "league": "wwe",
+   "name": "Worlds Collide Doomsday",
+   "start": "2026-12-15T00:00:00Z",
+   "hasTime": true,
+   "venue": "ESPN Wide World of Sports Complex",
+   "city": "Kissimmee, Florida",
+   "country": "United States",
+   "about": null
   }
  ],
- "generated": "2026-11-30T22:33:48Z"
+ "generated": "2026-12-02T06:56:55Z"
 }
