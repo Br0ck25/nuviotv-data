@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-02",
-  "to": "2026-12-17"
+  "from": "2026-12-03",
+  "to": "2026-12-18"
  },
  "leagues": [
   {
@@ -14,17 +14,6 @@
   }
  ],
  "events": [
-  {
-   "id": "2632488",
-   "league": "wwe",
-   "name": "NXT #866",
-   "start": "2026-12-02T01:00:00Z",
-   "hasTime": true,
-   "venue": "WWE Performance Center",
-   "city": "Orlando, Florida",
-   "country": "United States",
-   "about": "Singles Match Tony D'Angelo vs. Myles Borne Singles Match Sean Legacy vs. Saquon Shugars Triple Threat Match Daga vs. Lexis King vs. Dion Lennox WWE NXT North American Title #1 Contendership Fatal Four Way Match EK Prosper vs. Zilla Fatu vs. Kam Hendrix vs. Tristan Angels"
-  },
   {
    "id": "2624423",
    "league": "wwe",
@@ -92,5 +81,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-03T11:35:37Z"
+ "generated": "2026-12-04T17:59:26Z"
 }
