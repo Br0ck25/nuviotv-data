@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-03",
-  "to": "2026-12-18"
+  "from": "2026-12-06",
+  "to": "2026-12-21"
  },
  "leagues": [
   {
@@ -14,17 +14,6 @@
   }
  ],
  "events": [
-  {
-   "id": "2624423",
-   "league": "wwe",
-   "name": "SmackDown #1424",
-   "start": "2026-12-05T01:00:00Z",
-   "hasTime": true,
-   "venue": "Van Andel Arena",
-   "city": "Grand Rapids, Michigan",
-   "country": "United States",
-   "about": null
-  },
   {
    "id": "2624424",
    "league": "wwe",
@@ -81,5 +70,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-04T17:59:26Z"
+ "generated": "2026-12-07T22:53:53Z"
 }
