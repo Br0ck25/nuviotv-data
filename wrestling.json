@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-07",
-  "to": "2026-12-22"
+  "from": "2026-12-09",
+  "to": "2026-12-24"
  },
  "leagues": [
   {
@@ -15,21 +15,21 @@
  ],
  "events": [
   {
-   "id": "2624424",
+   "id": "2646975",
    "league": "wwe",
-   "name": "RAW #1750",
-   "start": "2026-12-08T01:00:00Z",
+   "name": "NXT #867",
+   "start": "2026-12-09T01:00:00Z",
    "hasTime": true,
-   "venue": "Huntington Center",
-   "city": "Toledo, Ohio",
+   "venue": "WWE Performance Center",
+   "city": "Orlando, Florida",
    "country": "United States",
-   "about": "Tag Team Match Bayley & Stephanie Vaquer vs. The Judgment Day (Raquel Rodriguez & Roxanne Perez) (w/Liv Morgan) Singles Match Lyra Valkyria vs. Sol Ruca Singles Match LA Knight vs. Dominik Mysterio (w/JD McDonagh) Ten Man Tag Team Match El Grande Americano, Je'Von Evans, Penta, Rey Fenix & Rey Mysterio vs."
+   "about": "Dark Match Tate Wilder vs. Fahd Tuwaiq Dark Match Skylar Raye vs. Delia Schweizer Tag Team Match Shiloh Hill & Zilla Fatu vs. Ultra Nueva (Noam Dar & Romeo Moreno) Singles Match Tony D'Angelo vs. Myles Borne AAA World Trios Title #1 Contendership Match DarkState (Cutler James, Dion Lennox & Osiris Griffin) vs."
   },
   {
    "id": "2624425",
    "league": "wwe",
    "name": "SmackDown #1425",
-   "start": "2026-12-11T00:00:00Z",
+   "start": "2026-12-11T12:00:00Z",
    "hasTime": true,
    "venue": "RAC Arena",
    "city": "Perth, Western Australia",
@@ -40,23 +40,34 @@
    "id": "2599797",
    "league": "wwe",
    "name": "Wrestlepalooza",
-   "start": "2026-12-12T00:00:00Z",
+   "start": "2026-12-12T12:00:00Z",
    "hasTime": true,
    "venue": "RAC Arena",
    "city": "Perth, Western Australia",
    "country": "Australia",
-   "about": null
+   "about": "Undisputed WWE Title Match Sami Zayn (c) vs. Kevin Owens WWE Intercontinental Title Match Ethan Page (c) vs. Chad Gable Singles Match Finn Balor vs. Gunther Tag Team Match 946 (Carmelo Hayes & Cruz Montana) (w/Bronco Nima, Jaida Parker, Lucien Price & Royce Keys) vs. ??? & Seth Rollins WWE Women's Title Match Tiffany Stratton (c) vs. Chelsea Green"
+  },
+  {
+   "id": "2646977",
+   "league": "wwe",
+   "name": "NXT TLC Tables Ladders and Chairs",
+   "start": "2026-12-13T00:00:00Z",
+   "hasTime": true,
+   "venue": "WWE Performance Center",
+   "city": "Orlando, Florida",
+   "country": "United States",
+   "about": "Singles Match Thea Hail vs. Chantel Monroe AAA World Trios Title Match Los Perros del Mal (Angel, Berto & Daga) (w/Karmen Petrovic) (c) vs. DarkState (Cutler James, Dion Lennox & Osiris Griffin) WWE NXT Tag Team Title Triple Threat Tables, Ladders & Chairs Match The Vanity Project (Brad Baylor & Ricky Smokes) (c) vs. Noam Dar & Romeo Moreno vs."
   },
   {
    "id": "2624426",
    "league": "wwe",
    "name": "RAW #1751",
-   "start": "2026-12-14T00:00:00Z",
+   "start": "2026-12-14T12:00:00Z",
    "hasTime": true,
    "venue": "RAC Arena",
    "city": "Perth, Western Australia",
    "country": "Australia",
-   "about": null
+   "about": "WWE Women's World Title #1 Contendership Match Bayley vs. Stephanie Vaquer"
   },
   {
    "id": "2626996",
@@ -68,7 +79,29 @@
    "city": "Kissimmee, Florida",
    "country": "United States",
    "about": null
+  },
+  {
+   "id": "2646979",
+   "league": "wwe",
+   "name": "SmackDown #1426",
+   "start": "2026-12-18T00:00:00Z",
+   "hasTime": true,
+   "venue": "PeoplesBank Arena",
+   "city": "Hartford, Connecticut",
+   "country": "United States",
+   "about": null
+  },
+  {
+   "id": "2646981",
+   "league": "wwe",
+   "name": "RAW #1753",
+   "start": "2026-12-21T00:00:00Z",
+   "hasTime": true,
+   "venue": "Capital One Arena",
+   "city": "Washington, District Of Columbia",
+   "country": "United States",
+   "about": null
   }
  ],
- "generated": "2026-12-08T21:24:54Z"
+ "generated": "2026-12-10T00:06:48Z"
 }
