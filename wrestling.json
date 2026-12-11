@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-09",
-  "to": "2026-12-24"
+  "from": "2026-12-10",
+  "to": "2026-12-25"
  },
  "leagues": [
   {
@@ -14,17 +14,6 @@
   }
  ],
  "events": [
-  {
-   "id": "2646975",
-   "league": "wwe",
-   "name": "NXT #867",
-   "start": "2026-12-09T01:00:00Z",
-   "hasTime": true,
-   "venue": "WWE Performance Center",
-   "city": "Orlando, Florida",
-   "country": "United States",
-   "about": "Dark Match Tate Wilder vs. Fahd Tuwaiq Dark Match Skylar Raye vs. Delia Schweizer Tag Team Match Shiloh Hill & Zilla Fatu vs. Ultra Nueva (Noam Dar & Romeo Moreno) Singles Match Tony D'Angelo vs. Myles Borne AAA World Trios Title #1 Contendership Match DarkState (Cutler James, Dion Lennox & Osiris Griffin) vs."
-  },
   {
    "id": "2624425",
    "league": "wwe",
@@ -101,7 +90,18 @@
    "city": "Washington, District Of Columbia",
    "country": "United States",
    "about": null
+  },
+  {
+   "id": "2646980",
+   "league": "wwe",
+   "name": "SmackDown #1427",
+   "start": "2026-12-25T00:00:00Z",
+   "hasTime": true,
+   "venue": "Capital One Arena",
+   "city": "Washington, District Of Columbia",
+   "country": "United States",
+   "about": null
   }
  ],
- "generated": "2026-12-10T00:06:48Z"
+ "generated": "2026-12-11T02:39:53Z"
 }
