@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-10",
-  "to": "2026-12-25"
+  "from": "2026-12-11",
+  "to": "2026-12-26"
  },
  "leagues": [
   {
@@ -18,12 +18,12 @@
    "id": "2624425",
    "league": "wwe",
    "name": "SmackDown #1425",
-   "start": "2026-12-11T12:00:00Z",
+   "start": "2026-12-11T11:00:00Z",
    "hasTime": true,
    "venue": "RAC Arena",
    "city": "Perth, Western Australia",
    "country": "Australia",
-   "about": null
+   "about": "Tag Team Match Kit Wilson & The Miz vs. ??? & ??? Singles Match Damian Priest vs. Lil Yachty Singles Match Cody Rhodes vs. Baron Corbin"
   },
   {
    "id": "2599797",
@@ -45,7 +45,7 @@
    "venue": "WWE Performance Center",
    "city": "Orlando, Florida",
    "country": "United States",
-   "about": "Singles Match Thea Hail vs. Chantel Monroe AAA World Trios Title Match Los Perros del Mal (Angel, Berto & Daga) (w/Karmen Petrovic) (c) vs. DarkState (Cutler James, Dion Lennox & Osiris Griffin) WWE NXT Tag Team Title Triple Threat Tables, Ladders & Chairs Match The Vanity Project (Brad Baylor & Ricky Smokes) (c) vs. Noam Dar & Romeo Moreno vs."
+   "about": "Singles Match Thea Hail vs. Chantel Monroe AAA World Trios Title Match Los Perros del Mal (Angel, Berto & Daga) (w/Karmen Petrovic) (c) vs. DarkState (Cutler James, Dion Lennox & Osiris Griffin) WWE NXT Tag Team Title Triple Threat Tables, Ladders & Chairs Match The Vanity Project (Brad Baylor & Ricky Smokes) (c) vs. Hank And Tank (Hank Walker & Tank Ledger) vs."
   },
   {
    "id": "2624426",
@@ -56,7 +56,7 @@
    "venue": "RAC Arena",
    "city": "Perth, Western Australia",
    "country": "Australia",
-   "about": "WWE Women's World Title #1 Contendership Match Bayley vs. Stephanie Vaquer"
+   "about": "Tag Team Match Kendal Grey & Wren Sinclair vs. Fatal Influence (Fallon Henley & Lainey Reid) (w/Jacy Jayne) Non Title Tag Team Match Noam Dar & Romeo Moreno vs. Je'Von Evans & Penta Singles Match Charlotte Flair vs. Izzi Dame Singles Match Kevin Owens vs. Shiloh Hill Non Title Match Liv Morgan vs. Kelani Jordan Singles Match Cody Rhodes vs. Zilla Fatu"
   },
   {
    "id": "2626996",
@@ -103,5 +103,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-11T02:39:53Z"
+ "generated": "2026-12-12T02:30:50Z"
 }
