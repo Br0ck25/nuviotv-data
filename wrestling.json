@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-11",
-  "to": "2026-12-26"
+  "from": "2026-12-12",
+  "to": "2026-12-27"
  },
  "leagues": [
   {
@@ -14,17 +14,6 @@
   }
  ],
  "events": [
-  {
-   "id": "2624425",
-   "league": "wwe",
-   "name": "SmackDown #1425",
-   "start": "2026-12-11T11:00:00Z",
-   "hasTime": true,
-   "venue": "RAC Arena",
-   "city": "Perth, Western Australia",
-   "country": "Australia",
-   "about": "Tag Team Match Kit Wilson & The Miz vs. ??? & ??? Singles Match Damian Priest vs. Lil Yachty Singles Match Cody Rhodes vs. Baron Corbin"
-  },
   {
    "id": "2599797",
    "league": "wwe",
@@ -103,5 +92,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-12T02:30:50Z"
+ "generated": "2026-12-13T01:12:47Z"
 }
