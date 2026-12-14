@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-12",
-  "to": "2026-12-27"
+  "from": "2026-12-13",
+  "to": "2026-12-28"
  },
  "leagues": [
   {
@@ -15,17 +15,6 @@
  ],
  "events": [
   {
-   "id": "2599797",
-   "league": "wwe",
-   "name": "Wrestlepalooza",
-   "start": "2026-12-12T12:00:00Z",
-   "hasTime": true,
-   "venue": "RAC Arena",
-   "city": "Perth, Western Australia",
-   "country": "Australia",
-   "about": "Undisputed WWE Title Match Sami Zayn (c) vs. Kevin Owens WWE Intercontinental Title Match Ethan Page (c) vs. Chad Gable Singles Match Finn Balor vs. Gunther Tag Team Match 946 (Carmelo Hayes & Cruz Montana) (w/Bronco Nima, Jaida Parker, Lucien Price & Royce Keys) vs. ??? & Seth Rollins WWE Women's Title Match Tiffany Stratton (c) vs. Chelsea Green"
-  },
-  {
    "id": "2646977",
    "league": "wwe",
    "name": "NXT TLC Tables Ladders and Chairs",
@@ -34,7 +23,7 @@
    "venue": "WWE Performance Center",
    "city": "Orlando, Florida",
    "country": "United States",
-   "about": "Singles Match Thea Hail vs. Chantel Monroe AAA World Trios Title Match Los Perros del Mal (Angel, Berto & Daga) (w/Karmen Petrovic) (c) vs. DarkState (Cutler James, Dion Lennox & Osiris Griffin) WWE NXT Tag Team Title Triple Threat Tables, Ladders & Chairs Match The Vanity Project (Brad Baylor & Ricky Smokes) (c) vs. Hank And Tank (Hank Walker & Tank Ledger) vs."
+   "about": "WWE NXT Tag Team Title Triple Threat Tables, Ladders & Chairs Match The Vanity Project (Brad Baylor & Ricky Smokes) (c) vs. Hank And Tank (Hank Walker & Tank Ledger) vs. Ultranueva (Noam Dar & Romeo Moreno) Singles Match Thea Hail vs. Chantel Monroe WWE NXT North American Title Match Jackson Drake (w/Brad Baylor, Myka Lockwood & Ricky Smokes) (c) vs."
   },
   {
    "id": "2624426",
@@ -51,7 +40,7 @@
    "id": "2626996",
    "league": "wwe",
    "name": "Worlds Collide Doomsday",
-   "start": "2026-12-15T00:00:00Z",
+   "start": "2026-12-16T00:00:00Z",
    "hasTime": true,
    "venue": "ESPN Wide World of Sports Complex",
    "city": "Kissimmee, Florida",
@@ -90,7 +79,18 @@
    "city": "Washington, District Of Columbia",
    "country": "United States",
    "about": null
+  },
+  {
+   "id": "2624428",
+   "league": "wwe",
+   "name": "RAW #1753",
+   "start": "2026-12-28T00:00:00Z",
+   "hasTime": true,
+   "venue": "Benchmark International Arena",
+   "city": "Tampa, Florida",
+   "country": "United States",
+   "about": null
   }
  ],
- "generated": "2026-12-13T01:12:47Z"
+ "generated": "2026-12-14T00:56:02Z"
 }
