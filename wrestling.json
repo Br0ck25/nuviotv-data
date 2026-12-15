@@ -1,8 +1,8 @@
 {
  "source": "TheSportsDB (thesportsdb.com)",
  "window": {
-  "from": "2026-12-13",
-  "to": "2026-12-28"
+  "from": "2026-12-14",
+  "to": "2026-12-29"
  },
  "leagues": [
   {
@@ -14,17 +14,6 @@
   }
  ],
  "events": [
-  {
-   "id": "2646977",
-   "league": "wwe",
-   "name": "NXT TLC Tables Ladders and Chairs",
-   "start": "2026-12-13T00:00:00Z",
-   "hasTime": true,
-   "venue": "WWE Performance Center",
-   "city": "Orlando, Florida",
-   "country": "United States",
-   "about": "WWE NXT Tag Team Title Triple Threat Tables, Ladders & Chairs Match The Vanity Project (Brad Baylor & Ricky Smokes) (c) vs. Hank And Tank (Hank Walker & Tank Ledger) vs. Ultranueva (Noam Dar & Romeo Moreno) Singles Match Thea Hail vs. Chantel Monroe WWE NXT North American Title Match Jackson Drake (w/Brad Baylor, Myka Lockwood & Ricky Smokes) (c) vs."
-  },
   {
    "id": "2624426",
    "league": "wwe",
@@ -92,5 +81,5 @@
    "about": null
   }
  ],
- "generated": "2026-12-14T00:56:02Z"
+ "generated": "2026-12-15T06:40:00Z"
 }
